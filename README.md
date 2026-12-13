@@ -1,3 +1,7 @@
+# 👋 Hello, I'm Devesh Yadav
+
+### 📊 A Passionate Data Analyst with Gen-AI 🚀
+
 # 💫 About Me:
 🔭 I'm currently working on **Data Analytics and Gen-AI projects**.<br><br>🤝 I'm looking to collaborate on **Data Analytics, Machine Learning, Artificial Intelligence and Data Science projects**.<br><br>💡 I'm interested in solving real-world business problems using data and building data-driven solutions.<br><br>🌱 I'm currently learning **Advanced SQL, Machine Learning, PySpark, Gen-AI and Cloud Technologies**.<br><br>💬 Ask me about **SQL, Python, Excel, Power BI, Data Visualization, and Exploratory Data Analysis (EDA)**.<br><br>🎯 My goal is to turn raw data into meaningful insights that help businesses make better decisions.<br><br>⚡ Fun fact: I enjoy exploring datasets, discovering hidden patterns, and turning numbers into stories.
 
